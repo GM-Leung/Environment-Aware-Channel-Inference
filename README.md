@@ -1,6 +1,4 @@
-# Environment-Aware Channel Inference via Cross-Modal Flow
-
-**From Multimodal Sensing to Wireless Channels**  
+# Environment-Aware Channel Inference via Cross-Modal Flow: From Multimodal Sensing to Wireless Channels #
 Guangming Liang, Mingjie Yang, Dongzhu Liu, Paul Henderson, and Lajos Hanzo  
 [IEEE Transactions on Mobile Computing, vol. 25, no. 11, pp. 20965-20981, 2026](https://doi.org/10.1109/TMC.2026.3717110) | [arXiv](https://arxiv.org/abs/2512.04966) | [BibTeX](references.bib)
 

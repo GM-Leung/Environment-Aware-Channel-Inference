@@ -92,4 +92,19 @@ The archive also contains `csi_true`, `prior_init`, `cav_indices` and `dataset_i
 
 ## Citation and acknowledgments
 
-Please cite [Liang et al.](https://doi.org/10.1109/TMC.2026.3717110) for the method and [Mao et al., ICC 2026, pp. 1-6](https://doi.org/10.1109/ICC59461.2026.11587897) for Multimodal-Wireless when using this adaptation. Both entries are available in [references.bib](references.bib). We thank the MMW authors for making their data available. The dataset is distributed separately under the terms stated on its project page.
+If you use Cross-Modal Flow in your research, please cite our paper.
+
+```bibtex
+@ARTICLE{11623723,
+  author={Liang, Guangming and Yang, Mingjie and Liu, Dongzhu and Henderson, Paul and Hanzo, Lajos},
+  journal={IEEE Transactions on Mobile Computing},
+  title={Environment-Aware Channel Inference via Cross-Modal Flow: From Multimodal Sensing to Wireless Channels},
+  year={2026},
+  volume={25},
+  number={11},
+  pages={20965-20981},
+  keywords={Modeling;Fluid flow;Learning (artificial intelligence);Multimodal sensors;Global Positioning System;Channel estimation;Timing;Complexity theory;Educational institutions;Laser radar;Environment-aware communications;multimodal sensing;pilot-free channel estimation;generative AI;flow matching;dynamic wireless environments},
+  doi={10.1109/TMC.2026.3717110}}
+```
+
+We thank Mao et al. for making the Multimodal-Wireless dataset available. If you use the dataset, please also cite their paper using the BibTeX entry in [references.bib](references.bib).
